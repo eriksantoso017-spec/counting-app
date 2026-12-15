@@ -1,0 +1,130 @@
+# ==============================================================================
+# Secrets, Environment & Credentials (NEVER COMMIT)
+# ==============================================================================
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!*.env.example
+
+*token.json*
+*credentials.json*
+service-account*.json
+secrets.json
+secrets.yaml
+secrets.yml
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.crt
+*.cer
+*.mobileprovision
+
+# Android / Mobile Signing & Config Secrets
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+**/local.properties
+
+# ==============================================================================
+# Platform Leftovers & Local IDE / OS Files
+# ==============================================================================
+.emergent/
+.gitconfig
+test_result.md
+
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================================================================
+# Build Outputs & Caches (All Subprojects)
+# ==============================================================================
+**/build/
+**/.gradle/
+**/.cache/
+dist/
+out/
+web-build/
+coverage/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.ipa
+*.class
+
+# ==============================================================================
+# Node / React Native / Expo (frontend)
+# ==============================================================================
+**/node_modules/
+**/.expo/
+**/.metro-cache/
+.metro-health-check*
+.pnp
+.pnp.js
+.yarn/install-state.gz
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ==============================================================================
+# Flutter (flutter_app)
+# ==============================================================================
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+app.*.symbols
+app.*.map.json
+
+# ==============================================================================
+# Kotlin / Android Native (kotlin_app)
+# ==============================================================================
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# ==============================================================================
+# Python (backend)
+# ==============================================================================
+**/__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# ==============================================================================
+# Logs, Databases & Archives
+# ==============================================================================
+*.log
+dump.rdb
+*.db
+*.sqlite
+*.sqlite3
+**/*.zip
+**/*.tar.gz
+**/*.tar
+**/*.tgz
+*.pack
+*.deb
+*.dylib
